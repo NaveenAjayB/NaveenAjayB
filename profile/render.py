@@ -20,38 +20,27 @@ OUT = HERE / "cards"
 STATIC = os.environ.get("STATIC") == "1"
 
 # ───────────────────────────── YOUR DETAILS (edit me) ─────────────────────────────
-# Everything here except USERNAME is SAMPLE text: replace it with your own details.
+# Profile details (from resume). Edit and push to update the cards.
 CFG = dict(
     username="NaveenAjayB",
-    name="Naveen Ajay B",                                   # SAMPLE
-    roles=["Full-Stack Developer", "AI / ML Enthusiast",    # SAMPLE
-           "Competitive Programmer", "Problem Solver"],
-    location="Chennai, India",                              # SAMPLE
-    college="SRM Institute of Science and Technology · 2023 – 2027",  # SAMPLE
-    learning="Learning system design & cloud-native apps",  # SAMPLE
-    top_skills="React, Node.js, Python, TypeScript, MongoDB",  # SAMPLE
-    status="open to internships",                           # SAMPLE
+    name="Naveen Ajay B",
+    roles=["Full-Stack Developer", "AI/ML Engineering Intern Candidate",
+           "LLM & NLP Builder", "Claude Code & Codex Power User"],
+    location="Chennai, India",
+    college="SRM Institute of Science and Technology · 2024 – 2028",
+    learning="Learning LLMs, NLP pipelines & applied ML",
+    top_skills="Python, TypeScript, React, Next.js, Node.js, MySQL",
+    status="open to AI/ML internships",
     # name, one-line description, language, tech slugs (see icons.json), solid colour key
     projects=[
-        ("university-admission-query-chatbot-SRM-", "AI chatbot that answers university admission queries instantly, 24x7.", "TypeScript", ["typescript", "nodedotjs", "mongodb"], "tangerine"),
-        ("Internlink", "Platform connecting students with internship openings and mentors.", "JavaScript", ["react", "nodedotjs", "mongodb"], "blush"),
-        ("editorshub-telebot", "Telegram bot that streamlines requests between editors and clients.", "Python", ["python", "telegram", "docker"], "sage"),
-        ("project-four", "SAMPLE: replace with your fourth project's one-line description.", "Python", ["python", "fastapi", "postgresql"], "butter"),
+        ("university-admission-query-chatbot-SRM-", "AI admissions chatbot with Ollama LLM, role-based access, JWT and Google OAuth.", "TypeScript", ["typescript", "nextdotjs", "nodedotjs", "mysql"], "tangerine"),
+        ("Internlink", "Internship discovery platform connecting students with openings.", "JavaScript", ["react", "nodedotjs", "express"], "blush"),
+        ("editorshub-telebot", "Telegram bot for resource sharing and task management in a creative community.", "Python", ["python", "telegram"], "sage"),
+        ("unify-ed", "University assistant dashboard: chat support, exam updates, timetable and faculty search.", "JavaScript", ["react", "javascript"], "butter"),
     ],
-    # label, slug, solved/rating text, big number, progress 0..1, profile url
-    platforms=[
-        ("LeetCode", "leetcode", "problems solved", 250, 0.50, "https://leetcode.com/u/NaveenAjayB"),
-        ("CodeChef", "codechef", "problems solved", 120, 0.40, "https://www.codechef.com/users/NaveenAjayB"),
-        ("GeeksforGeeks", "geeksforgeeks", "problems solved", 300, 0.60, "https://www.geeksforgeeks.org/user/NaveenAjayB"),
-        ("HackerRank", "hackerrank", "badges earned", 30, 0.45, "https://www.hackerrank.com/profile/NaveenAjayB"),
-    ],
+    platforms=[],
     links=[  # label, slug, url
-        ("Email", "gmail", "mailto:you@example.com"),                 # SAMPLE
-        ("LinkedIn", "linkedin", "https://www.linkedin.com/in/NaveenAjayB"),  # SAMPLE
-        ("LeetCode", "leetcode", "https://leetcode.com/u/NaveenAjayB"),
-        ("CodeChef", "codechef", "https://www.codechef.com/users/NaveenAjayB"),
-        ("GeeksforGeeks", "geeksforgeeks", "https://www.geeksforgeeks.org/user/NaveenAjayB"),
-        ("HackerRank", "hackerrank", "https://www.hackerrank.com/profile/NaveenAjayB"),
+        ("Email", "gmail", "mailto:ajainawin@gmail.com"),
         ("GitHub", "github", "https://github.com/NaveenAjayB"),
     ],
     # Tech stack: 3 rings x 12 tools (slug, label)
@@ -1197,7 +1186,7 @@ def achievements(D):
 @card
 def competitive(D):
     c = Card("10-competitive", 1280, 350, "Competitive programming profiles")
-    c.add(c.T(40, 54, "Competitive Programming", 26, TXT, 800, "b") + c.M(40, 78, "problems solved across the four big judges (SAMPLE counts, edit in render.py)", 12, MUTED))
+    c.add(c.T(40, 54, "Competitive Programming", 26, TXT, 800, "b") + c.M(40, 78, "problems solved across competitive judges", 12, MUTED))
     keys = ["tangerine", "blush", "sage", "butter"]
     cw, ch, gap = 290, 226, 20
     x0, y0 = 30, 96
