@@ -25,20 +25,13 @@
 
 <img src="profile/cards/09-achievements.svg" width="100%" alt="GitHub achievements" />
 
-<img src="profile/cards/10-competitive.svg" width="100%" alt="Competitive programming: LeetCode, CodeChef, GeeksforGeeks, HackerRank" />
-
 <a href="https://github.com/NaveenAjayB/university-admission-query-chatbot-SRM-"><img src="profile/cards/11-project-1.svg" width="49%" alt="Project: university-admission-query-chatbot-SRM-" /></a>
 <a href="https://github.com/NaveenAjayB/Internlink"><img src="profile/cards/11-project-2.svg" width="49%" alt="Project: Internlink" /></a>
 <a href="https://github.com/NaveenAjayB/editorshub-telebot"><img src="profile/cards/11-project-3.svg" width="49%" alt="Project: editorshub-telebot" /></a>
-<a href="https://github.com/NaveenAjayB/project-four"><img src="profile/cards/11-project-4.svg" width="49%" alt="Project: project-four" /></a>
+<a href="https://github.com/NaveenAjayB/unify-ed"><img src="profile/cards/11-project-4.svg" width="49%" alt="Project: unify-ed" /></a>
 
-<a href="mailto:you@example.com"><img src="profile/cards/12-link-1-email.svg" width="13.4%" alt="Email" /></a>
-<a href="https://www.linkedin.com/in/NaveenAjayB"><img src="profile/cards/12-link-2-linkedin.svg" width="13.4%" alt="LinkedIn" /></a>
-<a href="https://leetcode.com/u/NaveenAjayB"><img src="profile/cards/12-link-3-leetcode.svg" width="13.4%" alt="LeetCode" /></a>
-<a href="https://www.codechef.com/users/NaveenAjayB"><img src="profile/cards/12-link-4-codechef.svg" width="13.4%" alt="CodeChef" /></a>
-<a href="https://www.geeksforgeeks.org/user/NaveenAjayB"><img src="profile/cards/12-link-5-geeksforgeeks.svg" width="13.4%" alt="GeeksforGeeks" /></a>
-<a href="https://www.hackerrank.com/profile/NaveenAjayB"><img src="profile/cards/12-link-6-hackerrank.svg" width="13.4%" alt="HackerRank" /></a>
-<a href="https://github.com/NaveenAjayB"><img src="profile/cards/12-link-7-github.svg" width="13.4%" alt="GitHub" /></a>
+<a href="mailto:ajainawin@gmail.com"><img src="profile/cards/12-link-1-email.svg" width="20%" alt="Email" /></a>
+<a href="https://github.com/NaveenAjayB"><img src="profile/cards/12-link-2-github.svg" width="20%" alt="GitHub" /></a>
 
 <img src="profile/cards/13-footer.svg" width="100%" alt="Thanks for stopping by - let's build something that scales." />
 
